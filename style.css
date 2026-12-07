@@ -97,12 +97,7 @@
 }
 
 .about-text{
-   /* max-width: 500px;
-    margin: 10px auto;
-    text-align: justify;
-    letter-spacing: 0.7px*/
-
-    max-width: 850px;
+   max-width: 850px;
   margin: 0 auto;
   font-size: 1.05rem;
   line-height: 1.9;
@@ -116,7 +111,7 @@
     padding:4rem 5%
 }
 
-   .card {
+.card {
   display: inline-block;
   width: 24%;
   background-color: white;
